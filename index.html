@@ -1,0 +1,366 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Clase 1 · Origen y evolución histórica del concepto de ciudadanía</title>
+<style>
+:root{
+  --azul:#0b4f8a;
+  --azul2:#123d6b;
+  --celeste:#dff5ff;
+  --celeste2:#8bd8ff;
+  --blanco:#ffffff;
+  --gris:#f5f9fc;
+  --texto:#1f2937;
+  --verde:#1f9d55;
+  --rojo:#d93025;
+  --amarillo:#f2c94c;
+  --morado:#6b46c1;
+  --naranja:#f59e0b;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:linear-gradient(135deg,#e7f8ff,#ffffff 55%,#eaf7ff);
+  color:var(--texto);
+  line-height:1.6;
+}
+.topbar{
+  position:sticky;top:0;z-index:1000;
+  background:linear-gradient(90deg,var(--azul2),var(--azul),#43bff0);
+  color:white;
+  padding:14px 22px;
+  box-shadow:0 4px 18px rgba(0,0,0,.20);
+}
+.topbar h1{font-size:24px;margin:0}
+.topbar p{margin:3px 0 0;font-size:14px}
+.progress-wrap{height:8px;background:#c9efff}
+#progress{height:8px;width:0%;background:var(--amarillo);transition:.3s}
+.nav{
+  display:flex;gap:7px;overflow:auto;padding:8px 0 0;
+}
+.nav a{
+  color:white;text-decoration:none;border:1px solid #ffffff88;border-radius:999px;
+  padding:6px 10px;font-size:12px;white-space:nowrap;background:#ffffff18
+}
+main{max-width:1180px;margin:auto;padding:22px}
+.section{
+  background:white;
+  border-radius:26px;
+  padding:30px;
+  margin:22px 0;
+  box-shadow:0 7px 28px rgba(11,79,138,.13);
+  border:1px solid #ccefff;
+}
+h2{color:var(--azul);font-size:30px;margin-top:0;border-left:9px solid var(--celeste2);padding-left:12px}
+h3{color:var(--azul2);margin-bottom:8px}
+.badge{
+  display:inline-block;background:var(--celeste);color:var(--azul2);
+  border-radius:999px;padding:8px 14px;font-weight:700;margin:4px 4px 10px 0;border:1px solid #a8e6ff
+}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:16px}
+.card{
+  background:var(--gris);
+  padding:18px;
+  border-radius:18px;
+  border-left:7px solid var(--celeste2);
+}
+.theory{
+  background:#fbfdff;
+  border-left:8px solid var(--azul);
+  padding:20px;
+  margin:16px 0;
+  border-radius:18px;
+}
+.author{
+  background:#f2f0ff;border-left-color:var(--morado)
+}
+.key{
+  background:#eafff3;border-left-color:var(--verde)
+}
+.warning{
+  background:#fff7dc;border-left:8px solid var(--naranja);padding:18px;border-radius:18px;margin:16px 0
+}
+.problem{
+  background:#fff7dc;border-left:8px solid var(--naranja)
+}
+.challenge{
+  background:#f3f0ff;border-left:8px solid var(--morado)
+}
+.sim{
+  background:#eafff3;border-left:8px solid var(--verde)
+}
+table{width:100%;border-collapse:collapse;margin:14px 0;border-radius:14px;overflow:hidden}
+th,td{border:1px solid #c7e7f5;padding:12px;text-align:left;vertical-align:top}
+th{background:var(--azul);color:white}
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:14px}
+.step{
+  background:#f8fdff;border:1px solid #ccefff;border-radius:18px;padding:15px;
+}
+.icon{font-size:34px}
+.question{
+  background:#f8fcff;border:1px solid #d7eef8;border-radius:20px;padding:20px;margin:18px 0
+}
+.options{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin-top:10px}
+button.option, .btn{
+  background:white;color:var(--azul2);
+  border:2px solid #bfe8ff;border-radius:14px;
+  padding:13px;text-align:left;cursor:pointer;font-weight:700;transition:.2s
+}
+button.option:hover,.btn:hover{background:#eefaff;transform:translateY(-2px);box-shadow:0 4px 10px #0001}
+.feedback{
+  display:none;margin-top:12px;padding:13px;border-radius:14px;font-weight:700
+}
+.ok{display:block;background:#d8f3dc;color:#0b5d2a;border:1px solid #95d5b2}
+.bad{display:block;background:#fde2e1;color:#8b1e16;border:1px solid #f4a6a0}
+.mid{display:block;background:#fff3cd;color:#765700;border:1px solid #ffd966}
+textarea,input{
+  width:100%;border:1px solid #add8e8;border-radius:12px;
+  padding:12px;font-size:15px;margin:7px 0 12px
+}
+textarea{min-height:110px}
+.float{
+  position:fixed;right:18px;bottom:18px;background:#43bff0;color:#07345a;
+  border-radius:999px;padding:13px 17px;font-weight:800;box-shadow:0 5px 15px rgba(0,0,0,.25)
+}
+.score{font-size:20px;font-weight:800;color:var(--azul);background:var(--celeste);padding:15px;border-radius:16px}
+.small{font-size:13px;color:#536273}
+.printbtn{position:fixed;left:18px;bottom:18px;z-index:999;background:var(--azul);color:white;padding:12px 15px;border-radius:999px;border:0;box-shadow:0 5px 15px #0003;font-weight:800}
+@media(max-width:720px){
+  main{padding:12px}.section{padding:20px;border-radius:18px}.topbar{text-align:center}.float,.printbtn{position:static;margin:10px auto;display:block;width:max-content}
+  h2{font-size:24px}
+}
+@media print{
+ .topbar,.float,.printbtn{display:none} body{background:white} .section{box-shadow:none;page-break-inside:avoid;margin:10px 0}
+}
+</style>
+<script>
+let answered={}; let score=0;
+function choose(id, type, okMsg, badMsg, midMsg){
+  if(answered[id]) return;
+  answered[id]=true;
+  const fb=document.getElementById('fb_'+id);
+  if(type==='ok'){ fb.className='feedback ok'; fb.innerHTML='🟢 '+okMsg; if(id.startsWith('q')) score++; }
+  else if(type==='mid'){ fb.className='feedback mid'; fb.innerHTML='🟡 '+midMsg; }
+  else { fb.className='feedback bad'; fb.innerHTML='🔴 '+badMsg; }
+  updateProgress();
+  const box=document.getElementById('scoreBox'); if(box){box.innerHTML='Puntaje de evaluación: '+score+'/5';}
+}
+function checkText(id,fbid,words){
+  const text=document.getElementById(id).value.trim().toLowerCase();
+  let hits=0; words.forEach(w=>{ if(text.includes(w)) hits++; });
+  const fb=document.getElementById(fbid);
+  if(text.length>180 && hits>=2){fb.className='feedback ok';fb.innerHTML='🟢 Respuesta sólida: explica, justifica y usa conceptos de la clase.'}
+  else if(text.length>80 && hits>=1){fb.className='feedback mid';fb.innerHTML='🟡 Respuesta en proceso: agrega mayor fundamentación, comparación o ejemplo.'}
+  else{fb.className='feedback bad';fb.innerHTML='🔴 Respuesta insuficiente: amplía la idea y relaciónala con el marco teórico.'}
+  updateProgress();
+}
+function checkFields(ids,fbid,words){
+  const text=ids.map(x=>document.getElementById(x).value.trim().toLowerCase()).join(' ');
+  const filled=ids.filter(x=>document.getElementById(x).value.trim().length>12).length;
+  let hits=0; words.forEach(w=>{ if(text.includes(w)) hits++; });
+  const fb=document.getElementById(fbid);
+  if(filled===ids.length && hits>=2){fb.className='feedback ok';fb.innerHTML='🟢 Simulación completa: el equipo identifica el problema, decide y justifica con criterios ciudadanos.'}
+  else if(filled>=Math.ceil(ids.length/2)){fb.className='feedback mid';fb.innerHTML='🟡 Avance parcial: completen los campos y usen vocabulario de la clase.'}
+  else{fb.className='feedback bad';fb.innerHTML='🔴 Falta información: desarrollen cada campo con ideas claras.'}
+  updateProgress();
+}
+function updateProgress(){
+  const total=document.querySelectorAll('.feedback').length||1;
+  const done=[...document.querySelectorAll('.feedback')].filter(x=>x.className.includes('ok')||x.className.includes('bad')||x.className.includes('mid')).length;
+  const bar=document.getElementById('progress'); if(bar){bar.style.width=Math.round(done/total*100)+'%';}
+}
+function printPage(){window.print();}
+</script>
+</head>
+<body>
+<button class="printbtn" onclick="printPage()">Imprimir / guardar PDF</button>
+<header class="topbar">
+  <h1>Clase 1 · Origen y evolución histórica del concepto de ciudadanía</h1>
+  <p>Unidad Educativa Marista “Piera Grazia Bruccoleri” · Educación para la Ciudadanía · 1ro BGU · Docente autora: Yurelquis Marzo Villalón</p>
+  <div class="nav">
+    <a href="#inicio">Inicio</a><a href="#objetivos">Objetivos</a><a href="#teoria">Marco teórico</a><a href="#autores">Teorías</a><a href="#linea">Línea histórica</a><a href="#problemas">Problemas</a><a href="#retos">Retos</a><a href="#simulacion">Simulación</a><a href="#evaluacion">Evaluación</a><a href="#cierre">Cierre</a>
+  </div>
+</header>
+<div class="progress-wrap"><div id="progress"></div></div>
+<main>
+<section class="section" id="inicio">
+  <span class="badge">Unidad 1: Ciudadanía y derechos</span><span class="badge">Duración: 80 minutos</span>
+  <h2>Tema 1: Origen y evolución histórica del concepto de ciudadanía</h2>
+  <p>Esta clase estudia la ciudadanía como una construcción histórica. Desde la Grecia antigua hasta la democracia moderna, el concepto ha cambiado según las formas de organización social, las relaciones de poder, la ampliación de derechos y las luchas por la inclusión.</p>
+  <div class="warning"><strong>Pregunta generadora:</strong> ¿Ser ciudadano significa solo vivir en un país o implica participar, decidir, cumplir deberes y defender derechos?</div>
+  <h3>Subtemas</h3><span class="badge">La polis griega</span><span class="badge">Ciudadanos y no ciudadanos</span><span class="badge">Roma y la ciudadanía jurídica</span><span class="badge">Edad Media y súbditos</span><span class="badge">Ciudadanía moderna e integral</span>
+</section>
+
+<section class="section" id="objetivos">
+  <h2>🎯 Objetivos de aprendizaje</h2>
+  <div class="grid"><div class="card"><strong>1.</strong> Explicar el surgimiento de la ciudadanía en la polis griega y sus límites sociales.</div><div class="card"><strong>2.</strong> Comparar la ciudadanía griega, romana, medieval y moderna desde sus derechos y deberes.</div><div class="card"><strong>3.</strong> Argumentar la importancia de la ciudadanía actual como participación responsable en la escuela y la comunidad.</div></div>
+  <div class="theory key"><h3>Destreza de referencia</h3><p>CS.EC.5.1.1. Determinar el origen y evolución histórica del concepto “ciudadanía” en la Grecia y la Roma antigua.</p></div>
+</section>
+
+<section class="section" id="teoria">
+  <h2>📚 Marco teórico ampliado</h2>
+  
+    <div class="theory ">
+      <h3>1. La ciudadanía como construcción histórica y social</h3>
+      <p>La ciudadanía no es una idea natural ni apareció completa desde el inicio de la historia. Es una construcción social, política y jurídica que ha cambiado de acuerdo con las formas de organización de cada sociedad. En las primeras comunidades humanas existían reglas de convivencia, jerarquías y obligaciones, pero todavía no una ciudadanía en sentido político. El concepto comenzó a tomar forma cuando las sociedades organizaron espacios públicos de decisión y diferenciaron entre quienes podían participar en la vida colectiva y quienes quedaban excluidos. Por eso, hablar de ciudadanía exige reconocer avances y contradicciones: la historia muestra procesos de inclusión, pero también exclusiones sostenidas por género, origen, condición económica, edad o estatus jurídico.</p>
+    </div>
+    <div class="theory ">
+      <h3>2. La polis griega y el nacimiento de la ciudadanía política</h3>
+      <p>En la Antigua Grecia, especialmente en Atenas, la ciudadanía se desarrolló dentro de la polis, una ciudad-Estado con leyes, instituciones, prácticas religiosas, actividades económicas y espacios de deliberación. El ciudadano era aquel que participaba en los asuntos públicos, intervenía en asambleas, defendía militarmente la ciudad, cumplía obligaciones religiosas y contribuía a la vida comunitaria. El ágora fue un espacio fundamental porque allí se discutían problemas colectivos y se ejercía la palabra pública. Sin embargo, esta ciudadanía era restringida. No todos los habitantes de la polis eran ciudadanos: mujeres, esclavos, niños y extranjeros o metecos quedaban fuera de la decisión política. Así, Grecia aportó la idea de participación, pero no la universalidad de la ciudadanía.</p>
+    </div>
+    <div class="theory ">
+      <h3>3. Reformas políticas: Solón, Clístenes y la ampliación del cuerpo ciudadano</h3>
+      <p>La evolución de la ciudadanía en Atenas no fue lineal. Hubo avances y retrocesos marcados por conflictos entre aristócratas, campesinos, comerciantes y sectores populares. Las reformas de Solón buscaron limitar abusos de la aristocracia, aliviar tensiones por deudas y abrir ciertos espacios de participación. Más tarde, Clístenes reorganizó la comunidad política y fortaleció mecanismos de participación que permitieron ampliar la democracia ateniense. Aun así, la igualdad era limitada, pues la ciudadanía continuaba reservada a un grupo reducido. Estas reformas evidencian que la ciudadanía se construye mediante disputas sociales y transformaciones institucionales, no por concesiones espontáneas del poder.</p>
+    </div>
+    <div class="theory ">
+      <h3>4. Roma: ciudadanía como estatus jurídico</h3>
+      <p>En Roma, la ciudadanía adquirió un significado más legal y jurídico. Ser ciudadano romano implicaba tener derechos reconocidos por la ley, protección jurídica, posibilidad de participar en ciertas instituciones y deberes hacia la República o el Imperio. A diferencia del modelo griego, la ciudadanía romana pudo extenderse progresivamente a poblaciones incorporadas al dominio romano. Esto transformó la ciudadanía en un vínculo entre persona y Estado, con derechos y obligaciones codificados. La herencia romana es fundamental porque aportó la idea del ciudadano como sujeto protegido por un orden legal, principio que sigue presente en la ciudadanía contemporánea.</p>
+    </div>
+    <div class="theory ">
+      <h3>5. Edad Media: del ciudadano al súbdito</h3>
+      <p>Durante la Edad Media, el concepto clásico de ciudadanía perdió centralidad. La organización feudal se basó en vínculos de dependencia personal entre vasallos, señores y monarcas. La pertenencia social dependía más del nacimiento, el estamento y la lealtad que de la participación política. Las personas eran concebidas como súbditos antes que como ciudadanos. La Iglesia también influyó en la vida pública, configurando identidades colectivas de carácter religioso. Aunque existieron ciudades, gremios y formas de organización local, la ciudadanía activa como participación política amplia quedó debilitada frente a estructuras jerárquicas.</p>
+    </div>
+    <div class="theory key">
+      <h3>6. Ciudadanía moderna e integral</h3>
+      <p>Con el Renacimiento, la Ilustración y las revoluciones modernas, la ciudadanía volvió a colocarse en el centro de la reflexión política. La persona dejó de entenderse solo como súbdita y comenzó a ser reconocida como sujeto de derechos. En la actualidad, la ciudadanía no se reduce al voto ni a la nacionalidad: integra derechos civiles, políticos, sociales, económicos, culturales y responsabilidades comunitarias. Una ciudadanía integral exige participación, legalidad, pertenencia, reconocimiento y compromiso con el bien común. En la escuela, esta ciudadanía se expresa cuando se dialoga, se cumplen acuerdos, se respetan diferencias y se participa en decisiones colectivas.</p>
+    </div>
+</section>
+
+<section class="section" id="autores">
+  <h2>🏛️ Teorías y autores para comprender el tema</h2>
+  <p>Estas teorías permiten que la clase no se limite a datos históricos, sino que interprete la ciudadanía y los derechos como construcciones sociales, políticas y jurídicas.</p>
+  <div class="grid">
+    <div class="card author">
+      <h3>Aristóteles</h3>
+      <p>Comprendió al ciudadano como quien participa en las funciones deliberativas y judiciales de la polis. Para él, la ciudadanía estaba vinculada al ejercicio de la vida pública y al bien común.</p>
+    </div>
+    <div class="card author">
+      <h3>T. H. Marshall</h3>
+      <p>Propuso entender la ciudadanía moderna a partir de derechos civiles, políticos y sociales, lo que permite analizar su ampliación histórica.</p>
+    </div>
+    <div class="card author">
+      <h3>Guillermo O’Donnell</h3>
+      <p>Plantea la idea de ciudadanía integral, que no se limita a votar, sino que exige condiciones reales para ejercer derechos y participar democráticamente.</p>
+    </div>
+    <div class="card author">
+      <h3>Rousseau</h3>
+      <p>Relacionó la ciudadanía con la soberanía popular y la voluntad general, destacando que el pueblo debe ser fuente de legitimidad política.</p>
+    </div></div>
+</section>
+
+<section class="section" id="linea">
+  <h2>🧭 Línea histórica y organizador conceptual</h2>
+  <div class="timeline">
+    <div class="step"><div class="icon">🏛️</div><h3>Grecia</h3><p>Ciudadanía vinculada a participación en la polis; limitada a hombres libres.</p></div>
+    <div class="step"><div class="icon">⚖️</div><h3>Roma</h3><p>Ciudadanía como estatus jurídico con derechos y deberes.</p></div>
+    <div class="step"><div class="icon">🏰</div><h3>Edad Media</h3><p>Predomina el súbdito y la dependencia feudal.</p></div>
+    <div class="step"><div class="icon">📜</div><h3>Modernidad</h3><p>Surgen derechos, igualdad ante la ley y soberanía popular.</p></div>
+    <div class="step"><div class="icon">🗳️</div><h3>Actualidad</h3><p>Ciudadanía integral: derechos, deberes, participación y reconocimiento.</p></div></div>
+  <h3>Cuadro comparativo de análisis</h3>
+  <table><tr><th>Elemento</th><th>Explicación histórica</th><th>Lectura ciudadana actual</th></tr><tr><td>Participación</td><td>En Grecia se vinculó con deliberación en la polis, pero con exclusiones.</td><td>Hoy debe ser inclusiva, plural y respetuosa.</td></tr><tr><td>Legalidad</td><td>Roma fortaleció la ciudadanía como protección jurídica.</td><td>El Estado reconoce derechos y deberes mediante la ley.</td></tr><tr><td>Pertenencia</td><td>Antes dependía de nacimiento, sexo o condición social.</td><td>Actualmente debe basarse en dignidad humana e igualdad.</td></tr><tr><td>Responsabilidad</td><td>El ciudadano antiguo debía defender y servir a su ciudad.</td><td>El ciudadano actual participa, respeta normas y contribuye al bien común.</td></tr></table>
+</section>
+
+<section class="section" id="problemas">
+  <h2>⚠️ Situaciones problematizadoras</h2>
+  <p>Analiza cada caso. Las respuestas aparecen neutras; la retroalimentación se activa solo después de responder.</p>
+  
+        <div class="question">
+          <h3>Situación problematizadora 1: Participación limitada</h3>
+          <p>En el aula, algunos estudiantes dicen que solo deben opinar quienes tienen mejores calificaciones.</p>
+          <div class="options">
+            <button class="option" onclick="choose('p1','ok',`Correcto: la ciudadanía democrática exige participación amplia y reglas justas, no privilegios académicos.`,`Incorrecto: restringir la participación reproduce una ciudadanía excluyente.`,`Parcial: pueden liderar propuestas, pero no sustituir la participación de todos.`)">Todos deben poder participar con respeto y argumentos.</button>
+            <button class="option" onclick="choose('p1','bad',`Correcto: la ciudadanía democrática exige participación amplia y reglas justas, no privilegios académicos.`,`Incorrecto: restringir la participación reproduce una ciudadanía excluyente.`,`Parcial: pueden liderar propuestas, pero no sustituir la participación de todos.`)">Solo deben participar quienes tengan mejores notas.</button>
+            <button class="option" onclick="choose('p1','mid',`Correcto: la ciudadanía democrática exige participación amplia y reglas justas, no privilegios académicos.`,`Incorrecto: restringir la participación reproduce una ciudadanía excluyente.`,`Parcial: pueden liderar propuestas, pero no sustituir la participación de todos.`)">Pueden proponer, pero la decisión final debe abrirse al grupo.</button>
+          </div><div id="fb_p1" class="feedback"></div>
+        </div>
+        <div class="question">
+          <h3>Situación problematizadora 2: Ciudadanía sin deberes</h3>
+          <p>Un estudiante exige respeto, pero interrumpe y se burla de otros.</p>
+          <div class="options">
+            <button class="option" onclick="choose('p2','ok',`Correcto: los derechos se ejercen junto con deberes y responsabilidades.`,`Incorrecto: ningún derecho justifica vulnerar la dignidad de los demás.`,`Parcial: puede exigir respeto, pero también debe practicarlo.`)">Debe exigir respeto y respetar a los demás.</button>
+            <button class="option" onclick="choose('p2','bad',`Correcto: los derechos se ejercen junto con deberes y responsabilidades.`,`Incorrecto: ningún derecho justifica vulnerar la dignidad de los demás.`,`Parcial: puede exigir respeto, pero también debe practicarlo.`)">Puede exigir respeto aunque se burle.</button>
+            <button class="option" onclick="choose('p2','mid',`Correcto: los derechos se ejercen junto con deberes y responsabilidades.`,`Incorrecto: ningún derecho justifica vulnerar la dignidad de los demás.`,`Parcial: puede exigir respeto, pero también debe practicarlo.`)">Tiene razón, pero debe mejorar su conducta.</button>
+          </div><div id="fb_p2" class="feedback"></div>
+        </div>
+        <div class="question">
+          <h3>Situación problematizadora 3: Exclusión cotidiana</h3>
+          <p>Una compañera nueva no es tomada en cuenta en un trabajo grupal porque “no conoce a nadie”.</p>
+          <div class="options">
+            <button class="option" onclick="choose('p3','ok',`Correcto: se vulnera la inclusión y la participación como bases de ciudadanía.`,`Incorrecto: la pertenencia al grupo escolar exige reconocimiento y respeto.`,`Parcial: necesita apoyo del equipo, no aislamiento.`)">Debe integrarse y participar en igualdad de condiciones.</button>
+            <button class="option" onclick="choose('p3','bad',`Correcto: se vulnera la inclusión y la participación como bases de ciudadanía.`,`Incorrecto: la pertenencia al grupo escolar exige reconocimiento y respeto.`,`Parcial: necesita apoyo del equipo, no aislamiento.`)">No debe participar porque recién llega.</button>
+            <button class="option" onclick="choose('p3','mid',`Correcto: se vulnera la inclusión y la participación como bases de ciudadanía.`,`Incorrecto: la pertenencia al grupo escolar exige reconocimiento y respeto.`,`Parcial: necesita apoyo del equipo, no aislamiento.`)">Puede observar, pero el grupo debe ayudarla a integrarse.</button>
+          </div><div id="fb_p3" class="feedback"></div>
+        </div>
+</section>
+
+<section class="section" id="retos">
+  <h2>🧠 Retos de razonamiento</h2>
+  <p>Estos retos exigen análisis, comparación, toma de decisiones y justificación.</p>
+  
+        <div class="question">
+          <h3>Reto de razonamiento 1: Comparación histórica</h3>
+          <p>¿Cuál afirmación interpreta mejor la evolución de la ciudadanía?</p>
+          <div class="options">
+            <button class="option" onclick="choose('r1','ok',`Correcto: la ciudadanía pasó de privilegio restringido a condición vinculada con derechos, deberes y participación`,`Revisa el marco teórico: la ciudadanía no fue igual en todas las épocas`,`Respuesta parcial: reconoce un avance, pero falta explicar exclusiones y transformaciones`)">Fue un proceso de ampliación histórica de derechos y participación.</button>
+            <button class="option" onclick="choose('r1','bad',`Correcto: la ciudadanía pasó de privilegio restringido a condición vinculada con derechos, deberes y participación`,`Revisa el marco teórico: la ciudadanía no fue igual en todas las épocas`,`Respuesta parcial: reconoce un avance, pero falta explicar exclusiones y transformaciones`)">Siempre significó lo mismo para todas las personas.</button>
+            <button class="option" onclick="choose('r1','mid',`Correcto: la ciudadanía pasó de privilegio restringido a condición vinculada con derechos, deberes y participación`,`Revisa el marco teórico: la ciudadanía no fue igual en todas las épocas`,`Respuesta parcial: reconoce un avance, pero falta explicar exclusiones y transformaciones`)">Mejoró con el tiempo, aunque no sé cómo.</button>
+          </div><div id="fb_r1" class="feedback"></div>
+        </div>
+        <div class="question">
+          <h3>Reto de razonamiento 2: Pensamiento crítico</h3>
+          <p>¿Por qué la democracia griega es importante aunque excluía a muchas personas?</p>
+          <div class="options">
+            <button class="option" onclick="choose('r2','ok',`Correcto: porque aportó prácticas de deliberación política, aunque no fue universal`,`Revisa el marco teórico: no puede idealizarse como democracia perfecta`,`Respuesta parcial: reconoce un aporte, pero falta nombrar su límite excluyente`)">Porque inició prácticas de participación, pero con exclusiones.</button>
+            <button class="option" onclick="choose('r2','bad',`Correcto: porque aportó prácticas de deliberación política, aunque no fue universal`,`Revisa el marco teórico: no puede idealizarse como democracia perfecta`,`Respuesta parcial: reconoce un aporte, pero falta nombrar su límite excluyente`)">Porque garantizó derechos universales desde el inicio.</button>
+            <button class="option" onclick="choose('r2','mid',`Correcto: porque aportó prácticas de deliberación política, aunque no fue universal`,`Revisa el marco teórico: no puede idealizarse como democracia perfecta`,`Respuesta parcial: reconoce un aporte, pero falta nombrar su límite excluyente`)">Porque fue antigua y por eso importante.</button>
+          </div><div id="fb_r2" class="feedback"></div>
+        </div>
+        <div class="question">
+          <h3>Reto de razonamiento 3: Aplicación escolar</h3>
+          <p>¿Qué acción expresa ciudadanía en el aula?</p>
+          <div class="options">
+            <button class="option" onclick="choose('r3','ok',`Correcto: participar con respeto, cumplir acuerdos y defender derechos comunes`,`Revisa el marco teórico: la ciudadanía se practica en espacios cotidianos`,`Respuesta parcial: es parcialmente correcta si se añade responsabilidad`)">Proponer acuerdos y respetar opiniones diferentes.</button>
+            <button class="option" onclick="choose('r3','bad',`Correcto: participar con respeto, cumplir acuerdos y defender derechos comunes`,`Revisa el marco teórico: la ciudadanía se practica en espacios cotidianos`,`Respuesta parcial: es parcialmente correcta si se añade responsabilidad`)">No opinar para evitar problemas.</button>
+            <button class="option" onclick="choose('r3','mid',`Correcto: participar con respeto, cumplir acuerdos y defender derechos comunes`,`Revisa el marco teórico: la ciudadanía se practica en espacios cotidianos`,`Respuesta parcial: es parcialmente correcta si se añade responsabilidad`)">Votar, aunque sin escuchar a nadie.</button>
+          </div><div id="fb_r3" class="feedback"></div>
+        </div>
+</section>
+
+<section class="section" id="simulacion">
+  <h2>🧪 Simulación aplicada</h2>
+  <div class="card sim"><h3>Consejo ciudadano del aula</h3><p>El curso debe decidir una norma para mejorar la convivencia. Asuman roles de moderador, secretario, representantes y observadores. Deben tomar una decisión democrática y justificarla.</p></div>
+  <label><strong>Problema que afecta la convivencia</strong></label><input id="s1" placeholder="Escribe aquí..."><label><strong>Derecho ciudadano relacionado</strong></label><input id="s2" placeholder="Escribe aquí..."><label><strong>Deber que debe cumplirse</strong></label><input id="s3" placeholder="Escribe aquí..."><label><strong>Acuerdo democrático propuesto</strong></label><input id="s4" placeholder="Escribe aquí...">
+  <button class="btn" onclick="checkFields(['s1','s2','s3','s4'],'fb_sim',['ciudadanía','derecho','deber','participación','democracia'])">Revisar simulación</button><div id="fb_sim" class="feedback"></div>
+</section>
+
+<section class="section">
+  <h2>👤 Actividad individual</h2>
+  <p>Redacta un párrafo en el que expliques cómo ha cambiado el concepto de ciudadanía desde Grecia hasta hoy y cómo puedes ejercer ciudadanía en tu colegio.</p>
+  <textarea id="individual"></textarea>
+  <button class="btn" onclick="checkText('individual','fb_ind',['ciudadanía','derecho','deber','participación','democracia'])">Revisar actividad individual</button><div id="fb_ind" class="feedback"></div>
+</section>
+
+<section class="section">
+  <h2>🤝 Actividad colaborativa</h2>
+  <p>Elaboren en equipos un mapa conceptual titulado “De la polis al aula democrática”. Debe incluir ciudadanía, derechos, deberes, participación y exclusión.</p>
+  <table><tr><th>Concepto central</th><th>Ejemplo histórico</th><th>Problema actual</th><th>Propuesta ciudadana</th></tr>
+  <tr><td><input></td><td><input></td><td><input></td><td><input></td></tr></table>
+</section>
+
+<section class="section" id="evaluacion">
+  <h2>📋 Evaluación interactiva</h2>
+  <div class="question"><h3>Pregunta 1</h3><p>En Grecia, la ciudadanía se relacionó principalmente con:</p><div class="options"><button class="option" onclick="choose('q1','ok',`Correcto. La polis fue el espacio inicial de participación ciudadana.`,`Incorrecto. La respuesta no corresponde al origen griego del concepto.`)">Participación en la polis.</button><button class="option" onclick="choose('q1','bad',`Correcto. La polis fue el espacio inicial de participación ciudadana.`,`Incorrecto. La respuesta no corresponde al origen griego del concepto.`)">Obediencia feudal.</button><button class="option" onclick="choose('q1','bad',`Correcto. La polis fue el espacio inicial de participación ciudadana.`,`Incorrecto. La respuesta no corresponde al origen griego del concepto.`)">Actividad comercial privada.</button></div><div id="fb_q1" class="feedback"></div></div><div class="question"><h3>Pregunta 2</h3><p>En Roma, la ciudadanía destacó por su dimensión:</p><div class="options"><button class="option" onclick="choose('q2','ok',`Correcto. Roma aportó una ciudadanía asociada a derechos y protección legal.`,`Incorrecto. Debes recordar la importancia del derecho romano.`)">Jurídica y legal.</button><button class="option" onclick="choose('q2','bad',`Correcto. Roma aportó una ciudadanía asociada a derechos y protección legal.`,`Incorrecto. Debes recordar la importancia del derecho romano.`)">Exclusivamente religiosa.</button><button class="option" onclick="choose('q2','bad',`Correcto. Roma aportó una ciudadanía asociada a derechos y protección legal.`,`Incorrecto. Debes recordar la importancia del derecho romano.`)">Familiar y doméstica.</button></div><div id="fb_q2" class="feedback"></div></div><div class="question"><h3>Pregunta 3</h3><p>Durante la Edad Media predominó la figura del:</p><div class="options"><button class="option" onclick="choose('q3','ok',`Correcto. El feudalismo debilitó la ciudadanía política clásica.`,`Incorrecto. Revisa el paso de ciudadanía a subordinación feudal.`)">Súbdito.</button><button class="option" onclick="choose('q3','bad',`Correcto. El feudalismo debilitó la ciudadanía política clásica.`,`Incorrecto. Revisa el paso de ciudadanía a subordinación feudal.`)">Ciudadano universal.</button><button class="option" onclick="choose('q3','bad',`Correcto. El feudalismo debilitó la ciudadanía política clásica.`,`Incorrecto. Revisa el paso de ciudadanía a subordinación feudal.`)">Elector moderno.</button></div><div id="fb_q3" class="feedback"></div></div><div class="question"><h3>Pregunta 4</h3><p>La ciudadanía integral implica:</p><div class="options"><button class="option" onclick="choose('q4','ok',`Correcto. La ciudadanía contemporánea es amplia y activa.`,`Incorrecto. La ciudadanía no se reduce a vivir en un país.`)">Derechos, deberes y participación real.</button><button class="option" onclick="choose('q4','bad',`Correcto. La ciudadanía contemporánea es amplia y activa.`,`Incorrecto. La ciudadanía no se reduce a vivir en un país.`)">Solo tener nacionalidad.</button><button class="option" onclick="choose('q4','bad',`Correcto. La ciudadanía contemporánea es amplia y activa.`,`Incorrecto. La ciudadanía no se reduce a vivir en un país.`)">Obedecer sin opinar.</button></div><div id="fb_q4" class="feedback"></div></div><div class="question"><h3>Pregunta 5</h3><p>Una práctica ciudadana escolar es:</p><div class="options"><button class="option" onclick="choose('q5','ok',`Correcto. La escuela también es un espacio ciudadano.`,`Incorrecto. La exclusión o imposición contradicen la ciudadanía democrática.`)">Construir acuerdos de convivencia.</button><button class="option" onclick="choose('q5','bad',`Correcto. La escuela también es un espacio ciudadano.`,`Incorrecto. La exclusión o imposición contradicen la ciudadanía democrática.`)">Excluir al compañero nuevo.</button><button class="option" onclick="choose('q5','bad',`Correcto. La escuela también es un espacio ciudadano.`,`Incorrecto. La exclusión o imposición contradicen la ciudadanía democrática.`)">Imponer decisiones sin diálogo.</button></div><div id="fb_q5" class="feedback"></div></div>
+  <div class="score" id="scoreBox">Puntaje de evaluación: 0/5</div>
+</section>
+
+<section class="section" id="cierre">
+  <h2>✅ Cierre metacognitivo</h2>
+  <div class="theory key"><h3>Conclusión</h3><p>La ciudadanía es una construcción histórica que pasó de formas restringidas a modelos más amplios e integrales. Comprender su evolución permite reconocer que los derechos deben defenderse y que la participación responsable comienza en espacios cotidianos como el aula.</p></div>
+  <h3>Ticket de salida</h3>
+  <p>Completa: “Lo más importante que aprendí sobre ciudadanía y derechos fue...”</p>
+  <textarea id="ticket"></textarea>
+  <button class="btn" onclick="checkText('ticket','fb_ticket',['ciudadanía','derecho','deber','participación','democracia'])">Enviar ticket de salida</button><div id="fb_ticket" class="feedback"></div>
+  <h3>Tarea creativa</h3><p>Elabora una línea del tiempo ilustrada sobre la evolución de la ciudadanía: Grecia, Roma, Edad Media, modernidad y actualidad. En cada etapa explica quién participaba, qué derechos tenía y qué cambió.</p>
+</section>
+</main>
+<div class="float">🏛️ Clase 1</div>
+</body></html>
